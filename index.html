@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad / Privacy Policy — Klippo (Vektor Studio)</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --surface: #171a21;
+      --surface-alt: #1f242e;
+      --text: #f3f5f8;
+      --muted: #a6b0c3;
+      --coral: #ff4f70;
+      --cyan: #22d3ee;
+      --border: #2a3140;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container { max-width: 860px; margin: 0 auto; padding: 32px 20px 64px; }
+    header {
+      background: linear-gradient(135deg, rgba(255,79,112,0.16), rgba(34,211,238,0.12));
+      border: 1px solid var(--border); border-radius: 20px; padding: 28px 24px; margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+      color: var(--cyan); background: rgba(34,211,238,0.12); border: 1px solid rgba(34,211,238,0.35);
+      border-radius: 999px; padding: 4px 12px; margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; line-height: 1.2; }
+    .subtitle { margin: 0; color: var(--muted); font-size: 14px; }
+    .lang-bar { display: flex; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
+    .lang-btn {
+      cursor: pointer; border: 1px solid var(--border); background: var(--surface); color: var(--text);
+      padding: 8px 16px; border-radius: 10px; font-weight: 600; font-size: 14px;
+    }
+    .lang-btn.active { background: var(--coral); border-color: var(--coral); color: #fff; }
+    section {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+      padding: 22px 24px; margin-bottom: 16px;
+    }
+    h2 { margin: 0 0 10px; font-size: 18px; color: var(--cyan); }
+    p { margin: 0 0 12px; color: var(--text); }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 8px 0 0; padding-left: 20px; color: var(--text); }
+    li { margin-bottom: 8px; }
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .meta { background: var(--surface-alt); border-radius: 12px; padding: 14px 16px; font-size: 14px; color: var(--muted); }
+    .hidden { display: none; }
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 32px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">Vektor Studio · com.vektorstudio.klippo</div>
+      <h1 id="page-title">Política de Privacidad — Klippo</h1>
+      <p class="subtitle" id="page-date">Última actualización: 30 de noviembre de 2026</p>
+      <div class="lang-bar">
+        <button class="lang-btn active" id="btn-es" onclick="setLang('es')">Español</button>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <main id="content-es">
+      <section>
+        <h2>1. Información general</h2>
+        <p><strong>Klippo</strong> (<code>com.vektorstudio.klippo</code>) es una aplicación de edición de video, creación de clips verticales, edición de fotos con eliminación de fondo IA y diseño de miniaturas, desarrollada y publicada por <strong>Vektor Studio</strong>.</p>
+        <p>Tu privacidad es fundamental. Esta Política de Privacidad explica qué datos se procesan, cómo se utilizan los servicios de terceros integrados y qué control tienes sobre tu información.</p>
+      </section>
+      <section>
+        <h2>2. Procesamiento 100 % local de tus videos, fotos y audios</h2>
+        <p><strong>Klippo no requiere crear cuenta ni iniciar sesión.</strong> Todo el contenido multimedia que seleccionas o creas en la aplicación se procesa exclusivamente en tu dispositivo:</p>
+        <ul>
+          <li><strong>Videos, fotos y miniaturas:</strong> nunca se suben, copian ni transmiten a servidores de Vektor Studio.</li>
+          <li><strong>Eliminación de fondo con IA (ML Kit Subject Segmentation):</strong> el reconocimiento de personas y objetos se ejecuta 100 % en el dispositivo (<em>on-device</em>).</li>
+          <li><strong>Grabación de voz en off:</strong> el micrófono solo se activa cuando tú presionas grabar; el audio resultante se guarda únicamente en tu dispositivo dentro de tu proyecto local.</li>
+          <li><strong>Borradores y preferencias:</strong> se almacenan en la base de datos local de tu dispositivo.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>3. Permisos solicitados</h2>
+        <ul>
+          <li><strong>Selector multimedia oficial de Android (Photo Picker):</strong> solo accede a los videos o fotos que tú eliges expresamente, sin solicitar acceso masivo a toda tu galería en Android 10+.</li>
+          <li><strong>Almacenamiento (solo Android 8–9):</strong> utilizado únicamente para guardar los videos, fotos o miniaturas exportados en tu galería.</li>
+          <li><strong>Micrófono (<code>RECORD_AUDIO</code>):</strong> opcional y solicitado en el momento en que decides grabar voz en off.</li>
+          <li><strong>Notificaciones y servicio en primer plano:</strong> opcionales para mostrar el progreso de exportación mientras renderizas un video en segundo plano.</li>
+          <li><strong>Acceso a Internet:</strong> utilizado únicamente para cargar anuncios (Google AdMob), gestionar el consentimiento de privacidad (Google UMP) y descargar el modelo local de segmentación de ML Kit desde Google Play Services.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>4. Publicidad y servicios de terceros</h2>
+        <p>Para ofrecer Klippo de forma gratuita, la aplicación integra <strong>Google AdMob</strong> (Google Mobile Ads SDK) y <strong>Google User Messaging Platform (UMP)</strong> para mostrar anuncios (banner, nativos, intersticiales y anuncios recompensados opcionales para desbloquear exportación en 4K).</p>
+        <p>Google AdMob y los servicios de Google Play pueden recopilar y compartir automáticamente ciertos datos técnicos con fines de publicidad, medición, análisis y prevención de fraude, incluyendo:</p>
+        <ul>
+          <li><strong>Identificadores del dispositivo y otros IDs:</strong> ID de publicidad de Android (AAID) e identificadores de instancia de la app.</li>
+          <li><strong>Ubicación aproximada:</strong> inferida a partir de la dirección IP.</li>
+          <li><strong>Interacciones con la aplicación y anuncios:</strong> impresiones, clics y rendimiento de anuncios.</li>
+          <li><strong>Datos de diagnóstico y rendimiento:</strong> registros de fallos (<em>crash logs</em>) y métricas de estabilidad.</li>
+        </ul>
+        <p>Todos los datos transmitidos por los SDK de Google viajan cifrados en tránsito (HTTPS/TLS). Puedes consultar cómo Google utiliza estos datos en la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidad de Google</a> y en <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Cómo utiliza Google la información de apps que usan sus servicios</a>.</p>
+      </section>
+      <section>
+        <h2>5. Control del usuario, retención y eliminación de datos</h2>
+        <ul>
+          <li><strong>Datos locales:</strong> puedes borrar proyectos individuales, limpiar la caché temporal desde <em>Ajustes → Limpiar caché</em> o desinstalar Klippo para eliminar permanentemente todos los datos locales.</li>
+          <li><strong>Anuncios personalizados y ID de publicidad:</strong> puedes restablecer o eliminar tu ID de publicidad en cualquier momento desde <em>Ajustes de Android → Google → Anuncios</em>, o gestionar tu consentimiento en regiones EEE/Reino Unido/Suiza mediante el aviso de UMP.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>6. Privacidad de menores</h2>
+        <p>Klippo es una herramienta creativa para audiencia general y no está dirigida específicamente a menores de 13 años. Vektor Studio no recopila intencionadamente datos personales identificables de menores.</p>
+      </section>
+      <section>
+        <h2>7. Cambios y contacto</h2>
+        <p>Podemos actualizar esta Política de Privacidad periódicamente. La versión vigente estará siempre publicada en esta página.</p>
+        <div class="meta">
+          <strong>Desarrollador:</strong> Vektor Studio<br />
+          <strong>Aplicación:</strong> Klippo (<code>com.vektorstudio.klippo</code>)<br />
+          <strong>Correo de contacto:</strong> <a href="mailto:vektorstudio.soporte@gmail.com">vektorstudio.soporte@gmail.com</a>
+        </div>
+      </section>
+    </main>
+
+    <main id="content-en" class="hidden">
+      <section>
+        <h2>1. Overview</h2>
+        <p><strong>Klippo</strong> (<code>com.vektorstudio.klippo</code>) is a video editor, vertical clip creator, AI photo editor with background removal, and thumbnail studio developed and published by <strong>Vektor Studio</strong>.</p>
+        <p>Your privacy matters. This Privacy Policy explains what data is processed, how third-party SDKs operate, and how you can manage your privacy preferences.</p>
+      </section>
+      <section>
+        <h2>2. 100% On-Device Media Processing</h2>
+        <p><strong>Klippo does not require an account or sign-in.</strong> All media files you import or create are processed strictly on your device:</p>
+        <ul>
+          <li><strong>Videos, photos, and thumbnails:</strong> never uploaded, stored, or transmitted to Vektor Studio servers.</li>
+          <li><strong>AI Background Removal (ML Kit Subject Segmentation):</strong> subject detection runs 100% on-device.</li>
+          <li><strong>Voiceover recording:</strong> the microphone is only used when you explicitly tap Record; recordings stay strictly on your device.</li>
+          <li><strong>Drafts &amp; settings:</strong> saved locally on your device.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>3. Permissions Used</h2>
+        <ul>
+          <li><strong>Android Photo Picker:</strong> accesses only the specific videos or photos you choose, without requesting broad storage permissions on Android 10+.</li>
+          <li><strong>Storage (Android 8–9 only):</strong> used solely to save exported videos, photos, and thumbnails to your gallery.</li>
+          <li><strong>Microphone (<code>RECORD_AUDIO</code>):</strong> optional, requested just-in-time only if you use the Voiceover tool.</li>
+          <li><strong>Notifications &amp; Foreground Service:</strong> optional, used to display local export progress while rendering videos.</li>
+          <li><strong>Internet access:</strong> used exclusively to serve ads (Google AdMob), manage privacy consent (Google UMP), and download on-device ML Kit model files via Google Play Services.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>4. Advertising &amp; Third-Party Services</h2>
+        <p>To keep Klippo free, the app integrates <strong>Google AdMob</strong> (Google Mobile Ads SDK) and <strong>Google User Messaging Platform (UMP)</strong> to display banner, native, interstitial, and optional rewarded ads (for unlocking 4K export).</p>
+        <p>Google AdMob and Google Play Services may automatically collect and share certain technical data for advertising, analytics, and fraud prevention purposes, including:</p>
+        <ul>
+          <li><strong>Device or other IDs:</strong> Android Advertising ID (AAID) and app instance identifiers.</li>
+          <li><strong>Approximate location:</strong> inferred from IP address.</li>
+          <li><strong>App interactions:</strong> ad impressions, clicks, and interaction events.</li>
+          <li><strong>Diagnostics:</strong> crash logs and app performance metrics.</li>
+        </ul>
+        <p>All network traffic from Google SDKs is encrypted in transit (HTTPS/TLS). Learn more in <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from apps that use our services</a>.</p>
+      </section>
+      <section>
+        <h2>5. Your Controls, Retention &amp; Deletion</h2>
+        <ul>
+          <li><strong>Local data:</strong> delete drafts anytime, clear temporary cache under <em>Settings → Clear Cache</em>, or uninstall Klippo to permanently remove all local data.</li>
+          <li><strong>Advertising ID &amp; consent:</strong> reset or delete your Android Advertising ID under <em>Android Settings → Google → Ads</em>, or update your consent preferences via UMP where applicable.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>6. Children's Privacy</h2>
+        <p>Klippo is a general-audience creative tool and is not directed to children under 13. Vektor Studio does not knowingly collect personally identifiable information from children.</p>
+      </section>
+      <section>
+        <h2>7. Updates &amp; Contact</h2>
+        <p>We may update this Privacy Policy from time to time. The latest version will always be available on this page.</p>
+        <div class="meta">
+          <strong>Developer:</strong> Vektor Studio<br />
+          <strong>App:</strong> Klippo (<code>com.vektorstudio.klippo</code>)<br />
+          <strong>Contact email:</strong> <a href="mailto:vektorstudio.soporte@gmail.com">vektorstudio.soporte@gmail.com</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>© 2026 Vektor Studio · Klippo</footer>
+  </div>
+  <script>
+    function setLang(lang) {
+      const es = document.getElementById('content-es');
+      const en = document.getElementById('content-en');
+      const btnEs = document.getElementById('btn-es');
+      const btnEn = document.getElementById('btn-en');
+      const title = document.getElementById('page-title');
+      const date = document.getElementById('page-date');
+      if (lang === 'en') {
+        es.classList.add('hidden'); en.classList.remove('hidden');
+        btnEs.classList.remove('active'); btnEn.classList.add('active');
+        title.textContent = 'Privacy Policy — Klippo';
+        date.textContent = 'Last updated: November 30, 2026';
+        document.documentElement.lang = 'en';
+      } else {
+        en.classList.add('hidden'); es.classList.remove('hidden');
+        btnEn.classList.remove('active'); btnEs.classList.add('active');
+        title.textContent = 'Política de Privacidad — Klippo';
+        date.textContent = 'Última actualización: 30 de noviembre de 2026';
+        document.documentElement.lang = 'es';
+      }
+    }
+  </script>
+</body>
+</html>
